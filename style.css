@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;700&display=swap');
+
+body {
+    background-color: #f4fcf4; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+.brand-font {
+    font-family: 'Lobster', cursive; 
+    font-size: 1.8rem; 
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3); 
+}
+
+.navbar {
+    box-shadow: 0 0 10px rgba(25, 135, 84, 0.3); 
+}
+
+.card {
+    transition: transform 0.2s;
+    border: 1px solid #c3e6cb;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.display-4 {
+    font-family: 'Lobster', cursive; 
+    color: #198754; 
+}
